@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMDB Local Check 测试页面</title>
+  <style>
+    body {
+      font-family: 'Microsoft YaHei', sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+    .test-section {
+      margin: 30px 0;
+      padding: 20px;
+      background: #f8f9fa;
+      border-radius: 8px;
+    }
+    .test-text {
+      color: #333;
+      font-size: 16px;
+    }
+    .highlight {
+      background: #fff3cd;
+      padding: 2px 4px;
+      border-radius: 3px;
+    }
+    h1 {
+      color: #4CAF50;
+      text-align: center;
+    }
+    h2 {
+      color: #333;
+      border-bottom: 2px solid #4CAF50;
+      padding-bottom: 5px;
+    }
+    .instructions {
+      background: #d4edda;
+      padding: 15px;
+      border-radius: 6px;
+      color: #155724;
+    }
+  </style>
+</head>
+<body>
+  <h1>🔍 IMDB Local Check 测试页面</h1>
+  
+  <div class="instructions">
+    <strong>测试步骤：</strong><br>
+    1. 在 Chrome 中重新加载扩展（chrome://extensions/ → 刷新按钮）<br>
+    2. 刷新此页面<br>
+    3. 用鼠标选中下方的任意文本<br>
+    4. 如果选中区域下方出现绿色圆形按钮，则功能正常
+  </div>
+
+  <div class="test-section">
+    <h2>测试文本 1：电影名称</h2>
+    <p class="test-text">
+      请选中这段文本：<span class="highlight">The Shawshank Redemption</span>（肖申克的救赎）
+    </p>
+    <p class="test-text">
+      这是一部非常经典的电影，IMDb评分高达9.3分。
+    </p>
+  </div>
+
+  <div class="test-section">
+    <h2>测试文本 2：中文电影名</h2>
+    <p class="test-text">
+      请选中这段文本：<span class="highlight">霸王别姬</span>
+    </p>
+    <p class="test-text">
+      中国电影的经典之作，陈凯歌导演的代表作。
+    </p>
+  </div>
+
+  <div class="test-section">
+    <h2>测试文本 3：多词选择</h2>
+    <p class="test-text">
+      请选中：<span class="highlight">Forrest Gump Pulp Fiction</span>
+    </p>
+    <p class="test-text">
+      阿甘正传和低俗小说都是非常优秀的电影作品。
+    </p>
+  </div>
+
+  <div class="test-section">
+    <h2>测试文本 4：长文本</h2>
+    <p class="test-text">
+      <span class="highlight">Inception is a 2010 science fiction heist film written and directed by Christopher Nolan, who also produced the film with Emma Thomas.</span>
+    </p>
+    <p class="test-text">
+      盗梦空间是一部非常复杂的科幻电影，需要仔细观看才能理解其剧情。
+    </p>
+  </div>
+
+  <div class="test-section">
+    <h2>开发者调试</h2>
+    <p class="test-text">
+      如果按钮或功能页面没有出现，请按 F12 打开开发者工具，查看 Console 标签页，查找 [IMDB] 开头的日志信息。
+    </p>
+    <p class="test-text">
+      <strong>正常流程的日志：</strong><br>
+      1. 选中文本时：<br>
+      - [IMDB] Mouse up event triggered, selected text: xxx<br>
+      - [IMDB] Adding button with params: {...}<br>
+      - [IMDB] Button successfully added to DOM<br>
+      <br>
+      2. 点击按钮时：<br>
+      - [IMDB] Button clicked<br>
+      - [IMDB] showPopup called with params: {...}<br>
+      - [IMDB] Popup successfully added to DOM<br>
+      - [IMDB] showPopup completed successfully<br>
+    </p>
+    <p class="test-text">
+      <strong>常见问题：</strong><br>
+      - 如果看不到 "Button clicked" 日志：按钮点击事件可能被页面拦截<br>
+      - 如果看不到 "showPopup called" 日志：showPopup 函数未被调用<br>
+      - 如果看到 "Popup successfully added" 但看不到弹窗：弹窗可能在屏幕外或被遮挡<br>
+    </p>
+  </div>
+</body>
+</html>

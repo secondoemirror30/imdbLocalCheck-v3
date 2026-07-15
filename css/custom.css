@@ -1,0 +1,245 @@
+.imdb-local-check-btn {
+  position: fixed;
+  width: 32px;
+  height: 32px;
+  background: #4CAF50;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  border: 2px solid #fff;
+  transition: transform 0.2s;
+}
+
+.imdb-local-check-btn:hover {
+  transform: scale(1.1);
+}
+
+.imdb-local-check-btn img {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+
+.imdb-local-check-result {
+  position: fixed;
+  min-width: 300px;
+  max-width: 500px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  z-index: 99998;
+  overflow: hidden;
+}
+
+.imdb-local-check-header {
+  display: flex;
+  padding: 12px;
+  background: #f5f5f5;
+  border-bottom: 1px solid #eee;
+  gap: 8px;
+}
+
+.imdb-local-check-search-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+}
+
+.imdb-local-check-search-input:focus {
+  border-color: #4CAF50;
+}
+
+.imdb-local-check-search-btn {
+  padding: 8px 16px;
+  background: #4CAF50;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.imdb-local-check-search-btn:hover {
+  background: #45a049;
+}
+
+.imdb-local-check-content {
+  max-height: 400px;
+  overflow-y: auto;
+  padding: 12px;
+}
+
+.imdb-local-check-link {
+  display: block;
+  padding: 8px 12px;
+  color: #333;
+  text-decoration: none;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.imdb-local-check-link:last-child {
+  border-bottom: none;
+}
+
+.imdb-local-check-link:hover {
+  background: #f5f5f5;
+}
+
+.imdb-local-check-error {
+  color: #f44336;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+.imdb-local-check-all {
+  color: #999;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+.imdb-local-check-popup {
+  position: fixed;
+  min-width: 320px;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  z-index: 99999;
+  overflow: hidden;
+  border: 1px solid #eee;
+}
+
+.imdb-local-check-popup-header {
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.imdb-local-check-popup-search {
+  display: flex;
+  padding: 12px;
+  gap: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.imdb-local-check-popup-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.imdb-local-check-popup-input:focus {
+  border-color: #4CAF50;
+}
+
+.imdb-local-check-popup-search-btn {
+  padding: 8px 16px;
+  background: #4CAF50;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.imdb-local-check-popup-search-btn:hover {
+  background: #45a049;
+}
+
+.imdb-local-check-popup-buttons {
+  display: flex;
+  padding: 12px;
+  gap: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.imdb-local-check-popup-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.imdb-local-check-popup-btn:hover {
+  opacity: 0.9;
+}
+
+.imdb-local-check-popup-btn-get {
+  background: #2196F3;
+  color: #fff;
+}
+
+.imdb-local-check-popup-btn-put {
+  background: #FF9800;
+  color: #fff;
+}
+
+.imdb-local-check-popup-btn-run {
+  background: #9C27B0;
+  color: #fff;
+}
+
+.imdb-local-check-popup-result {
+  padding: 12px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.imdb-local-check-popup-result-header {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 13px;
+}
+
+.imdb-local-check-popup-result-content {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.imdb-local-check-popup-link {
+  display: block;
+  color: #2196F3;
+  text-decoration: none;
+  margin-bottom: 4px;
+  padding: 4px 0;
+}
+
+.imdb-local-check-popup-link:hover {
+  text-decoration: underline;
+}
+
+.imdb-local-check-popup-error {
+  color: #f44336;
+}
+
+.imdb-local-check-popup-success {
+  color: #4CAF50;
+}

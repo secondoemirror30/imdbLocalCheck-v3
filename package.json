@@ -1,0 +1,17 @@
+{
+  "name": "imdb-local-check-v3",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "IMDB Local Check Chrome Extension - Manifest V3",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "show-report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^20.19.43"
+  }
+}

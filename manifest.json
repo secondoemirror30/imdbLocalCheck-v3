@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "IMDB Local Check",
+  "version": "2.0.0",
+  "description": "本地资源检查扩展",
+  "icons": {
+    "16": "img/icon.png",
+    "48": "img/icon.png",
+    "128": "img/icon.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "img/icon.png",
+      "48": "img/icon.png",
+      "128": "img/icon.png"
+    },
+    "default_title": "IMDB Local Check",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["js/utils.js", "js/content-script.js"],
+      "css": ["css/custom.css"]
+    }
+  ],
+  "background": {
+    "service_worker": "js/background.js"
+  },
+  "permissions": ["cookies", "nativeMessaging"],
+  "host_permissions": ["*://115.com/*", "http://localhost:9000/*", "https://localhost:9000/*"],
+  "web_accessible_resources": [
+    {
+      "resources": ["img/icon.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
